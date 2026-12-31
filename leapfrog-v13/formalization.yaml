@@ -2,16 +2,13 @@
 version: "v0.4"
 
 project:
-  name: "Van der Waerden Leapfrog v13: 131 new lower bounds for w(2;3,k), k = 51 to 200"
+  name: "Van der Waerden Leapfrog: 131 New and Improved Lower Bounds for w(2; 3, k), k ≤ 200"
   description: >-
-    Lean 4 proofs of 131 lower bounds W(3,k) > n, that is w(2;3,k) >= n + 1, for k = 51, 57, 58,
-    65, 67, 71, 72, 73, 76 to 81, 83, 84 and 86 to 200. For each row an explicit red/blue coloring of 1..n has
-    no red 3-term arithmetic progression and no blue k-term arithmetic progression. Each
-    coloring is stored as a bit mask and checked by kernel evaluation (decide +kernel). At
-    every one of the 131 rows the bound exceeds the best bound published by others that we
-    know of, as of 31 December 2026. These are lower bounds only; the exact values are open. The accompanying
-    paper's table also lists other rows taken from published work; those
-    are not part of this entry.
+    We prove lower bounds for the van der Waerden numbers w(3, k) = w(2; 3, k) at 131 values of k ≤ 200, each from an explicit coloring checked by two independent programs; the accompanying archive proves all 131 bounds in Lean 4 from the same colorings.
+
+    At 32 values of k our bound improves on the best previous explicit bound we know of: k = 51, 57, 58, 65, 67, 71, 72, 73, 76, . . . , 81, 83 and 84, every k from 86 to 100, and k = 199. For example, w(3, 71) ≥ 5121, up from 5106 (+15); w(3, 79) ≥ 5947, up from 5907 (+40); and w(3, 81) ≥ 6145, up from 6060 (+85).
+
+    At 99 values, every k from 101 to 198 and k = 200, we found no earlier coloring for that k itself; for example, w(3, 110) ≥ 10356, w(3, 130) ≥ 15007, w(3, 150) ≥ 18765, w(3, 170) ≥ 24710 and w(3, 190) ≥ 31459. The tables compare each bound with the best previous explicit value for that k. This builds on the work of Helton091 (27 Dec 2026); Roland (27 Dec 2026); Ahmed, Kullmann and Snevily (2014); Roland (14 Dec 2026); Chvátal (1970); Beeler and O’Neil (1979); Landman, Robertson and Culver (2005); Kouril (2006) and at least six other authors.
   authors:
     - "Kevin Buehler (GitHub: Kbuehler17), with AI assistance"
   license: "Apache-2.0"
