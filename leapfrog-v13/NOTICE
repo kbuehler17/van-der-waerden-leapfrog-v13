@@ -1,0 +1,47 @@
+Van der Waerden Leapfrog, version 13: Lean proofs of 131 lower bounds for w(3,k)
+Copyright 2026 Kevin Buehler
+
+This work is licensed under the Apache License 2.0 (file LICENSE). It builds on the work
+of the authors below. We thank them.
+
+Colorings in this repository
+
+1. Helton091, repository Helton091/vdw-superquadratic-uniform-lean4 (GitHub, commit
+   b2a34efd, 27 December 2026), Apache License 2.0,
+   https://github.com/Helton091/vdw-superquadratic-uniform-lean4.
+   The colorings for k = 51, 57, 58, 65, 67, 71, 72, 73, 76 to 81, 83, 84, 86 and 87 build on the colorings
+   published there: each contains long stretches of one of Helton091's colorings, with
+   changes. The colorings for k = 88 to 200 were found by our own searches; we know of no
+   published coloring they build on.
+
+Lean code in this repository
+
+2. formal-conjectures (Google DeepMind), Apache License 2.0,
+   https://github.com/google-deepmind/formal-conjectures.
+   The definitions of W, mixedMonoAPGuaranteeSet, Set.IsAPOfLength and Set.IsAPOfLengthWith in Challenge.lean and
+   VdWLeap/Base.lean are copied from FormalConjectures/GreensOpenProblems/14.lean and
+   FormalConjecturesForMathlib/Combinatorics/AP/Basic.lean.
+
+3. Dominic Dabish, Green14 proofs in DomTheDeveloper/formal-conjectures (revision
+   013a0f04de0057d2bd1034c7cc4caf10ac8dc2cf), Apache License 2.0,
+   https://github.com/DomTheDeveloper/formal-conjectures.
+   The finite-existence theorem and the bridge from an explicit coloring to a bound in
+   VdWLeap/Base.lean are adapted from these proofs.
+
+Other sources of the accompanying paper's table
+
+The paper's table of w(3,k) for k = 3 to 200 also uses colorings of the following authors.
+None of their colorings is in this repository.
+
+4. Rodrigue Roland, Zenodo, https://doi.org/10.5281/zenodo.25171800 (14 December 2026,
+   CC BY 4.0) and https://doi.org/10.5281/zenodo.25698277 (27 December 2026, MIT).
+5. Yuxuan Xu, "A Lean certificate for W(3,33) > 1088", Zenodo, 8 December 2026,
+   https://doi.org/10.5281/zenodo.24967144 (Apache 2.0). It builds on Kevin Buehler's
+   certificate W(3,33) > 1083 of 6 December 2026.
+6. T. Ahmed, O. Kullmann and H. Snevily, "On the van der Waerden numbers w(2; 3, t)",
+   Discrete Applied Mathematics 174 (2014) 27 to 51.
+7. M. S. Chowdhury, C. R. Codel and M. J. H. Heule, "TaSSAT: Transfer and Share SAT",
+   TACAS 2024, LNCS 14570, 34 to 42.
+8. Helton091, as in item 1, for 30 further rows of the table.
+
+The colorings and Lean proofs not credited above are by Kevin Buehler, with AI assistance.
